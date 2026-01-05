@@ -23,7 +23,7 @@ command for checking branches
 git branch
 
 command for adding repository
-git repository name path
+git repository add name path
 
 list repositories
 git repository -v
