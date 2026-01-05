@@ -18,3 +18,4 @@ commad for adding staged files to local repository
 
 command for listing all untracked files
 >git status
+
