@@ -19,3 +19,13 @@ commad for adding staged files to local repository
 command for listing all untracked files
 >git status
 
+command for checking branches
+git branch
+
+command for adding repository
+git repository name path
+
+list repositories
+git repository -v
+
+
